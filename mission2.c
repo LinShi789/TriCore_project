@@ -9,7 +9,7 @@ int main(void){
     float R1, R2, R3, R4, R5, R6, R7, R8;
     scanf("%f %f %f %f %f %f %f %f", &R1, &R2, &R3, &R4, &R5, &R6, &R7, &R8);//Input different resistance values
     float R_l=series(R1,R2);//Calculate the total resistance of the two resistors in the left branch,name it R_l
-    float R_c=parallel(R3,R4);//Calculate  total resistance of the two parallel branches in the middle and name it R_c
+    float R_c=parallel(R3,R4);//Calculate the total resistance of the two parallel branches in the middle and name it R_c
     float R_r=R5+parallel(R6,R7)+R8;
     /*Calculate the total resistance of the right branch,
      connect R6 and R7 in parallel, and then connect R5 and R8 in series*/
@@ -20,11 +20,11 @@ int main(void){
     return 0;
 }
 
-    float series(float R1,float R2){
-        double R;
-        R=R1+R2*1.0;
-        return R;
-        //A function for calculating the total resistance in series
+float series(float R1,float R2){
+    double R;
+    R=R1+R2*1.0;
+    return R;
+    //A function for calculating the total resistance in series
 }
     float parallel(float R1,float R2){
         double R;
